@@ -9,7 +9,7 @@ load_dotenv()
 
 model = SentenceTransformer('all-MiniLM-L6-v2')
 
-client= Groq(api_key=os.getenv("API_Key"))
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 
 def extract_text_from_pdf(uploaded_file):
